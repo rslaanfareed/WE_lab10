@@ -1,0 +1,6 @@
+Student Profile
+
+Name: Arslan
+Registration Number: 24-SE-36
+Department: Software Engineering
+University: UET Taxila
